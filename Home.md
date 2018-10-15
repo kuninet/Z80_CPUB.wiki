@@ -4,7 +4,9 @@
 - [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)などとセットで動作するZ80 CPUボードです。SBC8080バスに接続して動作します。
   - [SBC8080 CPUルーズキット](https://vintagechips.wordpress.com/2018/06/24/sbc8080-cpu%e3%83%ab%e3%83%bc%e3%82%ba%e3%82%ad%e3%83%83%e3%83%88/)と完全互換ではありません。
     - 外部リセット(#RESETIN)が配線されていません。
-    - DMAに対応していません。(#BUSREQ/#BUSACK)
+    - DMAに対応していません。
+      - #BUSREQ/#BUSACKに対応していません。
+      - DMAに伴う#IOR/Wや#MEMR/Wのハイインピーダンス対応を実施していません。
 
 ☆CPUボード単体ではRAM/ROM/シリアル等のチップがないため動作確認ができません。
 
