@@ -1,0 +1,28 @@
+# Z80 CPUボード (KZ80-CPUB)
+## 概要
+
+- [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)などとセットで動作するZ80 CPUボードです。SBC8080バスに接続して動作します。
+  - [SBC8080 CPUルーズキット](https://vintagechips.wordpress.com/2018/06/24/sbc8080-cpu%e3%83%ab%e3%83%bc%e3%82%ba%e3%82%ad%e3%83%83%e3%83%88/)と完全互換ではありません。
+    - 外部リセット(#RESETIN)が配線されていません。
+    - DMAに対応していません。(#BUSREQ/#BUSACK)
+
+☆CPUボード単体ではRAM/ROM/シリアル等のチップがないため動作確認ができません。
+
+## 回路図について
+
+- 回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.pdf)にあります。
+
+## 組み付けする部品等について
+
+- 本ボードで使用するZ80 CPUは Z84C0020PEC(CMOSタイプ)の稼働を確認しています。
+- クロックに使用する水晶振動子は回路図上 7.3728MHzとしていますが、10MHz程度までは動作しました。(18MHzだとダメでした...)
+- ロジックICは水晶振動子の発振に使用するインバータは必ずCMOSタイプを使用してください。数MHzなので74HC04で発振します。アンバッファードタイプのインバータ(74HCU04)の方が良いかもしれません。
+  - 水晶発振用インバータ以外は74LSタイプでも動作すると思います。
+
+## ソフトウェアについて
+
+- [SBC8080データパック](http://www.amy.hi-ho.ne.jp/officetetsu/storage/sbc8080_datapack.zip)の機械語モニター、Tyny BASIC、Grant's BASIC等が動作します。
+　　- [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)用にROMを焼く際は、EEPROM 28C256タイプはピンの互換性が無いため、そのままではつかえません。(下駄を自作すればOKですが...)
+
+## 参考リンク
+- 
