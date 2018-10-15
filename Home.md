@@ -1,4 +1,7 @@
 # Z80 CPUボード (KZ80-CPUB)
+
+![基板画像](img/kiban.jpg)
+
 ## 概要
 
 - [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)などとセットで動作するZ80 CPUボードです。SBC8080バスに接続して動作します。
