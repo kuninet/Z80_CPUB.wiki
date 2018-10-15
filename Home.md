@@ -24,5 +24,13 @@
 - [SBC8080データパック](http://www.amy.hi-ho.ne.jp/officetetsu/storage/sbc8080_datapack.zip)の機械語モニター、Tyny BASIC、Grant's BASIC等が動作します。
 　　- [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)用にROMを焼く際は、EEPROM 28C256タイプはピンの互換性が無いため、そのままではつかえません。(下駄を自作すればOKですが...)
 
+## ライセンスについて
+
+- [README.md](https://github.com/kuninet/Z80_CPUB/blob/master/README.md)にも書きましたが、この基板に関連するデータ等についてはMIT License のもとで公開します。[LICENSE.txt](https://github.com/kuninet/Z80_CPUB/blob/master/LICENSE.txt)を参照してください。
+
 ## 参考リンク
-- 
+
+- [SBC8080 SUBボードへつなぐZ80 CPUボードの作成](https://kuninet.wordpress.com/2018/08/01/sbc8080-sub%e3%83%9c%e3%83%bc%e3%83%89%e3%81%b8%e3%81%a4%e3%81%aa%e3%81%90z80-cpu%e3%83%9c%e3%83%bc%e3%83%89%e3%81%ae%e4%bd%9c%e6%88%90/)
+- [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)
+- [SBC8080 CPUルーズキット](https://vintagechips.wordpress.com/2018/06/24/sbc8080-cpu%e3%83%ab%e3%83%bc%e3%82%ba%e3%82%ad%e3%83%83%e3%83%88/)
+
