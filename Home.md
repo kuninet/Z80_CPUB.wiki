@@ -35,7 +35,7 @@
 
 ## ソフトウェアについて
 
-- [SBC8080データパック](http://www.amy.hi-ho.ne.jp/officetetsu/storage/sbc8080_datapack.zip)の機械語モニター、Tyny BASIC、Grant's BASIC等が動作します。
+- [SBC8080データパック](http://www.amy.hi-ho.ne.jp/officetetsu/storage/sbc8080_datapack.zip)の機械語モニター、Tiny BASIC、Grant's BASIC等が動作します。
   - [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)用にROMを焼く際は、EEPROM 28C256タイプはピンの互換性が無いため、そのままではつかえません。([下駄を自作](https://kuninet.wordpress.com/2018/07/09/sbc8080%e3%83%ab%e3%83%bc%e3%82%ba%e3%82%ad%e3%83%83%e3%83%88%e3%82%92%e7%b5%84%e3%81%bf%e7%ab%8b%e3%81%a6%e3%82%8b/)すればOKですが...)
 
 ## ライセンスについて
