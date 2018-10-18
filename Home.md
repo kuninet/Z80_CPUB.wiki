@@ -31,6 +31,8 @@
 
 ## 組み付けする部品等について
 
+下記は部品組み付け例です。
+
 ![部品つき基板](img/KZ80-CPUB-1.jpg)
 
 - [部品表はこちら](https://github.com/kuninet/Z80_CPUB/blob/master/KiCAD/Z80-CPUB.ods)にあります。OpenOfficeなどの表計算ソフトデータとなっています。
