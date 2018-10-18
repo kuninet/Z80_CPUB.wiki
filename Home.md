@@ -18,10 +18,10 @@
 - Z80 CPUのアドレスバス、データバス
   - Z80 CPUのアドレスバス、データバスはSBC8080バスへ直結しています。Rev.1ではバッファを装備していないためドライブ能力はCPUの規格によります。
   - データバスについては10kΩでプルアップしています。これはZ80 CPUの割込みモード0(ゼロ)での動作の際 FFhをデータバスへINPUTする(RST 38hを認識させる)ことを意図しています。
-- メモリー読み・書き/I/O読み書き制御信号
-  - メモリー読み・書き/I/O読み書き制御信号はZ80 CPUの#MEMREQ/#IOREQと#RD/#WRをOR回路入れて生成しています。
+- メモリー読み・書き、I/O読み書き制御信号
+  - メモリー読み・書き/I/O読み書き制御信号はZ80 CPUの#MEMREQ/#IOREQと#RD/#WRをORゲート(74HC32)へ入れて生成しています。
 - 水晶振動子発振回路
-  - 水晶振動子は74HC04 or 74HCU04で発振させています。
+  - 水晶振動子はインバータ(74HC04 or 74HCU04)で発振させています。
 - リセット回路
   - リセット回路は抵抗器+電解コンデンサで構成した回路からシュミットトリガインバータ(74HC14)を通してZ80 CPUへ接続しています。
   - また、SBC8080バスへi8080系チップ用の正論理のリセット信号も出力しています。
@@ -52,11 +52,10 @@
 
 ## ライセンスについて
 
-- [README.md](https://github.com/kuninet/Z80_CPUB/blob/master/README.md)にも書きましたが、この基板に関連するデータ等についてはMIT License のもとで公開します。[LICENSE.txt](https://github.com/kuninet/Z80_CPUB/blob/master/LICENSE.txt)を参照してください。
+- [README.md](https://github.com/kuninet/Z80_CPUB/blob/master/README.md)にも書きましたが、この基板に関連するデータ等について MIT License のもとで公開します。[LICENSE.txt](https://github.com/kuninet/Z80_CPUB/blob/master/LICENSE.txt)を参照してください。
 
 ## 参考リンク
 
 - [SBC8080 SUBボードへつなぐZ80 CPUボードの作成](https://kuninet.wordpress.com/2018/08/01/sbc8080-sub%e3%83%9c%e3%83%bc%e3%83%89%e3%81%b8%e3%81%a4%e3%81%aa%e3%81%90z80-cpu%e3%83%9c%e3%83%bc%e3%83%89%e3%81%ae%e4%bd%9c%e6%88%90/)
 - [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)
 - [SBC8080 CPUルーズキット](https://vintagechips.wordpress.com/2018/06/24/sbc8080-cpu%e3%83%ab%e3%83%bc%e3%82%ba%e3%82%ad%e3%83%83%e3%83%88/)
-
