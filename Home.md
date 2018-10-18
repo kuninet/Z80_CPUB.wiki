@@ -1,7 +1,5 @@
 # Z80 CPUボード (KZ80-CPUB)
 
-![基板](img/KZ80-CPUB-2.jpg)
-
 ## 概要
 
 - [SBC8080 SUBルーズキット](https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)などとセットで動作するZ80 CPUボードです。SBC8080バスに接続して動作します。
@@ -32,10 +30,6 @@
 - [KiCADデータ等はこちら](https://github.com/kuninet/Z80_CPUB)にあります。参考にしてください。
 
 ## 組み付けする部品等について
-
-下記は部品組み付け例です。
-
-![部品つき基板](img/KZ80-CPUB-1.jpg)
 
 - [部品表はこちら](https://github.com/kuninet/Z80_CPUB/blob/master/KiCAD/Z80-CPUB.ods)にあります。OpenOfficeなどの表計算ソフトデータとなっています。
 - 本ボードで使用するZ80 CPUは Z84C0020PEC(CMOSタイプ)の稼働を確認しています。
