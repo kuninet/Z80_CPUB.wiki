@@ -48,6 +48,16 @@
 
 - [README.md](https://github.com/kuninet/Z80_CPUB/blob/master/README.md)にも書きましたが、この基板に関連するデータ等について MIT License のもとで公開します。[LICENSE.txt](https://github.com/kuninet/Z80_CPUB/blob/master/LICENSE.txt)を参照してください。
 
+## 謝辞
+
+- 本基板を作成するにあたり、いろいろな助言、アイデアをいただきました。ありがとうございます。
+  - @vintagechips さま (SBCシリーズ原作)
+  - @tendai22plus さま
+  - @tomi9tw さま
+  - @DAI_2040 さま
+  - @mobi1255 さま
+  - Twitterで助言頂いた皆々様
+
 ## 参考リンク
 
 - [SBC8080 SUBボードへつなぐZ80 CPUボードの作成](https://kuninet.wordpress.com/2018/08/01/sbc8080-sub%e3%83%9c%e3%83%bc%e3%83%89%e3%81%b8%e3%81%a4%e3%81%aa%e3%81%90z80-cpu%e3%83%9c%e3%83%bc%e3%83%89%e3%81%ae%e4%bd%9c%e6%88%90/)
