@@ -11,6 +11,11 @@
 
 - ☆CPUボード単体ではRAM/ROM/シリアル等のチップがないため、必ずSBC8080 SUBルーズキット等と合わせて動作確認ください。
 
+## 部品組み付け例
+- 部品の組付け例はこちらです。
+
+![組み付け例](img/KZ80-CPUB-1.jpg)
+
 ## 回路について
 - 回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.pdf)にあります。
 - Z80 CPUのアドレスバス、データバス
