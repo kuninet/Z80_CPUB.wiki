@@ -17,7 +17,10 @@
 ![組み付け例](img/KZ80-CPUB-1.jpg)
 
 ## 回路について
-- REV1の回路図は、[リリース1.2](https://github.com/kuninet/Z80_CPUB/releases/tag/1.2)のzipファイルをご覧ください。
+- REV1の回路図は、[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB-REV1.pdf)または[リリース1.2](https://github.com/kuninet/Z80_CPUB/releases/tag/1.2)のzipファイルをご覧ください。
+
+![回路図REV1](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB-REV1.jpg)
+
 - 最新リビジョン(試作中)の回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.pdf)にあります。
 
 ![回路図](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.jpg)
