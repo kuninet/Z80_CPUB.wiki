@@ -26,10 +26,6 @@
 
 ![回路図REV1](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB-REV1.jpg)
 
-- 最新リビジョン(試作中)の回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.pdf)にあります。
-
-![回路図](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.jpg)
-
 - Z80 CPUのアドレスバス、データバス
   - Z80 CPUのアドレスバス、データバスはSBC8080バスへ直結しています。Rev.1ではバッファを装備していないためドライブ能力はCPUの規格によります。
   - データバスについては10kΩでプルアップしています。これはZ80 CPUの割込みモード0(ゼロ)での動作の際 FFhをデータバスへINPUTする(RST 38hを認識させる)ことを意図しています。
