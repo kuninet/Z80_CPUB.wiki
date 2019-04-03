@@ -7,8 +7,11 @@
 ## 各基板リビジョンごとの説明ページについて
 
 - 各リビジョンごとの解説ページは以下になります。
-  - [KZ80-CPUB REV1](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV1) 
-  - [KZ80-CPUB REV2](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV2) (改良バージョン・・・試作段階なので既知の問題があります)
+
+|リビジョン|備考|
+|--|--|
+|[KZ80-CPUB REV1](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV1)|初期バージョン|
+|[KZ80-CPUB REV2](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV2)|改良バージョン・・・試作段階なので既知の問題があります|
 
 ## ライセンスについて
 
