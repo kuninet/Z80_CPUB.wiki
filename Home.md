@@ -11,7 +11,8 @@
 |リビジョン|備考|
 |--|--|
 |[KZ80-CPUB REV1](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV1)|初期バージョン|
-|[KZ80-CPUB REV2](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV2)|改良バージョン・・・試作段階なので既知の問題があります|
+|[KZ80-CPUB REV2](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV2)|改良バージョン(DMA対応、INTA一部対応)|
+|[KZ80-CPUB REV3](https://github.com/kuninet/Z80_CPUB/wiki/KZ80-CPUB-REV3)|改良バージョン(8259用INTA対応、Z80制御バス対応)|
 
 ## ライセンスについて
 

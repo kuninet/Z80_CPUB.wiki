@@ -15,9 +15,9 @@
 
 
 ## 回路について
-- 回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.pdf)にあります。
+- 回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB-REV2.pdf)にあります。
 
-![回路図](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.jpg)
+![回路図](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB-REV2.jpg)
 
 - Z80 CPUのアドレスバス、データバス
   - Z80 CPUのアドレスバス、データバスはSBC8080バスへ直結しています。
