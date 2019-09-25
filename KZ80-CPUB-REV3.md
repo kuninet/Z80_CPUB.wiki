@@ -11,6 +11,12 @@
 - Intel 8259割り込みコントローラー用のINTA(割り込みアクノリッジ)信号の出力対応を実施しました。
 - Z80制御信号(\M1、\RD、\WR、\IORQ、\MEMRQ...)用の専用バスを装備しました。KZ80-ZilogIOで使用します。
 
+## 基板製造データ等
+
+- プリント基板製造のためのKiCADデータ、ガーバーデータなどは以下にあります。
+  - https://github.com/kuninet/Z80_CPUB/releases/tag/3.0
+
+![](img/KZ80-CPUB-REV3.jpg)
 
 ## 回路について
 - 回路図は[こちら](https://github.com/kuninet/Z80_CPUB/blob/master/img/Z80-CPUB.pdf)にあります。
