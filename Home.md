@@ -31,9 +31,9 @@
 ## 参考リンク
 
 - KZ80-CPUB Rev.1
-  - https://kuninet.wordpress.com/2018/10/18/kz80-cpub-rev-1/
+  - https://kuninet.org/2018/10/18/kz80-cpub-rev-1/
 - SBC8080 SUBボードへつなぐZ80 CPUボードの作成
-  - https://kuninet.wordpress.com/2018/08/01/sbc8080-sub%e3%83%9c%e3%83%bc%e3%83%89%e3%81%b8%e3%81%a4%e3%81%aa%e3%81%90z80-cpu%e3%83%9c%e3%83%bc%e3%83%89%e3%81%ae%e4%bd%9c%e6%88%90/
+  - https://kuninet.org/2018/08/01/sbc8080-sub%e3%83%9c%e3%83%bc%e3%83%89%e3%81%b8%e3%81%a4%e3%81%aa%e3%81%90z80-cpu%e3%83%9c%e3%83%bc%e3%83%89%e3%81%ae%e4%bd%9c%e6%88%90/
 - SBC8080 SUBルーズキット
   - https://vintagechips.wordpress.com/2018/06/23/sbc8080-sub%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/
 - SBC8080 CPUルーズキット
